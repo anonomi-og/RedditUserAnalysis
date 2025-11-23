@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+praw
+openai
+sqlalchemy
+pandas
+python-dotenv

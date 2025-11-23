@@ -1,0 +1,179 @@
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    background-color: #f0f0f0;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.badge.age {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.badge.bias {
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.badge.sentiment {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 0.5rem;
+}
+
+/* User Info Section */
+.user-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    text-align: center;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.info-label {
+    font-size: 0.8rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Heatmap */
+.heatmap-container {
+    display: flex;
+    flex-direction: column;
+    overflow-x: auto;
+}
+
+.heatmap-grid {
+    display: grid;
+    grid-template-columns: 60px repeat(24, 1fr);
+    gap: 2px;
+}
+
+.heatmap-header {
+    font-size: 0.7rem;
+    text-align: center;
+    color: #666;
+    padding-bottom: 5px;
+}
+
+.heatmap-day-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+}
+
+.heatmap-cell {
+    aspect-ratio: 1;
+    border-radius: 2px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.heatmap-cell:hover {
+    transform: scale(1.2);
+    z-index: 10;
+    border: 1px solid #333;
+}
+
+/* Highlights */
+.highlight-item {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #ccc;
+}
+
+.highlight-item.top {
+    border-left-color: #4caf50;
+}
+
+.highlight-item.low {
+    border-left-color: #f44336;
+}
+
+.highlight-item.controversial {
+    border-left-color: #ff9800;
+}
+
+.highlight-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.highlight-score {
+    font-weight: bold;
+}
+
+.highlight-content {
+    font-style: italic;
+    color: #333;
+}
+
+.highlight-link {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.highlight-link:hover {
+    text-decoration: underline;
+}
